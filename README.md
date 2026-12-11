@@ -1,4 +1,30 @@
-# Assignment 4 — Forms and Validation
+<div align="center">
+
+# 📝 Forms & Validation
+
+**HTML5 and Bootstrap form validation with custom JavaScript checks.**
+
+Assignment 4 · *Web Technologies 1* · Astana IT University
+
+### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A4/)
+
+![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A4?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A4?style=flat-square)
+
+[Pages](#pages) •
+[How to Run](#how-to-run) •
+[Testing](#testing) •
+[How Validation Works](#how-validation-works) •
+[Deployment](#deployment) •
+[Documentation](#documentation)
+
+</div>
+
+---
 
 A simple website built with HTML, CSS, and JavaScript. It includes three pages, one for each assignment section, connected by a navigation bar. Each of the first two pages contains two task cards. Cards are displayed in two columns on desktop and one column on smaller screens. The registration page uses a centered card with fields that stack vertically on smaller screens. Tasks 2–4 use Bootstrap 5.3.8 through a CDN. No build tools or package installation are required.
 
@@ -44,7 +70,7 @@ Tasks 1 and 2 use HTML attributes to trigger the browser's built-in validation. 
 
 ## Deployment
 
-- Repository: [AITU-WEBT4](https://github.com/adilzhandev/AITU-WT-A4)
+- Repository: [AITU-WT-A4](https://github.com/adilzhandev/AITU-WT-A4)
 - Live website: [GitHub Pages](https://adilzhandev.github.io/AITU-WT-A4/)
 
 The website is published from the root of the `main` branch using GitHub Pages. Both links are needed for submission. The student must complete the oral defense and live coding tasks in class.
@@ -53,3 +79,11 @@ The website is published from the root of the `main` branch using GitHub Pages. 
 
 - [Getting started with Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
 - [Bootstrap form validation](https://getbootstrap.com/docs/5.3/forms/validation/)
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>
