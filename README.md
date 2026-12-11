@@ -80,10 +80,8 @@ The website is published from the root of the `main` branch using GitHub Pages. 
 - [Getting started with Bootstrap](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
 - [Bootstrap form validation](https://getbootstrap.com/docs/5.3/forms/validation/)
 
----
+## 👤 Author
 
-<div align="center">
+<img src="https://github.com/adilzhandev.png" width="40" align="left">
 
-**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
-
-</div>
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · Astana IT University
