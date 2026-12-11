@@ -6,14 +6,14 @@
 
 Assignment 4 · *Web Technologies 1* · Astana IT University
 
-### [🔗 Open the live website](https://adilzhandev.github.io/AITU-WT-A4/)
+### [🔗 Open the live website](https://adilzhandev.github.io/form-validation/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-markup-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-styles-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-WT-A4?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-WT-A4?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-222222?style=flat-square&logo=githubpages&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/adilzhandev/form-validation?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/form-validation?style=flat-square)
 
 [Pages](#pages) •
 [How to Run](#how-to-run) •
@@ -70,8 +70,8 @@ Tasks 1 and 2 use HTML attributes to trigger the browser's built-in validation. 
 
 ## Deployment
 
-- Repository: [AITU-WT-A4](https://github.com/adilzhandev/AITU-WT-A4)
-- Live website: [GitHub Pages](https://adilzhandev.github.io/AITU-WT-A4/)
+- Repository: [adilzhandev/form-validation](https://github.com/adilzhandev/form-validation)
+- Live website: [GitHub Pages](https://adilzhandev.github.io/form-validation/)
 
 The website is published from the root of the `main` branch using GitHub Pages. Both links are needed for submission. The student must complete the oral defense and live coding tasks in class.
 
